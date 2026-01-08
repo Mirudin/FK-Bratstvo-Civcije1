@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FK Bukovičke Čivčije</title>
+  <meta name="description" content="Zvanična web stranica FK Bukovičke Čivčije – vijesti, raspored, tim, galerija i kontakt." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Preskoči na sadržaj</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">FK</div>
+        <div>
+          <div class="brand-title">FK Bukovičke Čivčije</div>
+          <div class="brand-subtitle">Tim · Zajedništvo · Fudbal</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Glavna navigacija">
+        <a href="#vijesti">Vijesti</a>
+        <a href="#raspored">Raspored</a>
+        <a href="#tim">Tim / Igrači</a>
+        <a href="#galerija">Slike</a>
+        <a href="#clanstvo">Članstvo</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Dobro došli u FK Bukovičke Čivčije</h1>
+          <p class="lead">
+            Sve informacije o klubu na jednom mjestu: vijesti, raspored utakmica i treninga,
+            tim, fotografije i kontakt. Vidimo se na terenu.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button" href="#raspored">Raspored</a>
+            <a class="button button-secondary" href="#kontakt">Kontakt</a>
+          </div>
+
+          <ul class="highlights" aria-label="Kratke informacije">
+            <li><strong>Trening:</strong> Uto & Čet 18:30</li>
+            <li><strong>Domaće utakmice:</strong> Sub/Ned</li>
+            <li><strong>Lokacija:</strong> Stadion / teren Bukovičke</li>
+          </ul>
+
+          <p class="muted small" style="margin-top:.9rem">
+            Za ažuriranje: promijeni trening, lokaciju i termine prema stvarnom rasporedu kluba.
+          </p>
+        </div>
+
+        <div class="hero-card" role="note" aria-label="Brze informacije">
+          <h2>Brze informacije</h2>
+          <p>
+            Tražiš sljedeću utakmicu, rezultate ili trening?
+            Najbrže ćeš pronaći u <a class="text-link" href="#raspored">Rasporedu</a>.
+          </p>
+          <p class="muted small" style="margin:0">
+            Ako želite, ovdje možemo dodati i tabelu/rezultate ili link na ligu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIJESTI -->
+    <section class="section" id="vijesti">
+      <div class="container">
+        <h2>Vijesti</h2>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Rezultat vikenda</h3>
+            <p class="muted">Datum</p>
+            <p>
+              Kratak izvještaj: rezultat, strijelci i najvažniji momenti utakmice.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Obavijest o treningu</h3>
+            <p class="muted">Datum</p>
+            <p>
+              Informacije o terminu, okupljanju, opremi ili eventualnim promjenama (vrijeme, teren).
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Klupske novosti</h3>
+            <p class="muted">Datum</p>
+            <p>
+              Turniri, radne akcije, sponzori i sve ostale važne informacije za članove i navijače.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RASPORED -->
+    <section class="section alt" id="raspored">
+      <div class="container">
+        <h2>Raspored</h2>
+
+        <div class="table" role="table" aria-label="Raspored događaja">
+          <div class="row header" role="row">
+            <div role="columnheader">Datum</div>
+            <div role="columnheader">Vrijeme</div>
+            <div role="columnheader">Događaj</div>
+            <div role="columnheader">Lokacija</div>
+          </div>
+
+          <div class="row" role="row">
+            <div role="cell">05.03.2026</div>
+            <div role="cell">18:30</div>
+            <div role="cell">Trening</div>
+            <div role="cell">Stadion / teren</div>
+          </div>
+
+          <div class="row" role="row">
+            <div role="cell">09.03.2026</div>
+            <div role="cell">15:00</div>
+            <div role="cell">Domaća utakmica</div>
+            <div role="cell">Stadion / teren</div>
+          </div>
+
+          <div class="row" role="row">
+            <div role="cell">16.03.2026</div>
+            <div role="cell">15:00</div>
+            <div role="cell">Gostujuća utakmica</div>
+            <div role="cell">—</div>
+          </div>
+        </div>
+
+        <p class="muted small">
+          Ako imate Google kalendar ili link lige, možemo ga dodati ovdje da raspored bude automatski ažuran.
+        </p>
+      </div>
+    </section>
+
+    <!-- TIM / IGRAČI -->
+    <section class="section" id="tim">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tim / Igrači</h2>
+          <p class="muted">
+            Spisak igrača, brojevi i pozicije. Fotografije ubacite u folder <code>images/</code>.
+          </p>
+        </div>
+
+        <div class="team-block card">
+          <div class="team-header">
+            <h3>Prvi tim</h3>
+            <p class="muted small">Sezona: unesite sezonu</p>
+          </div>
+
+          <div class="player-grid" aria-label="Spisak igrača">
+            <article class="player">
+              <img src="images/igrac-01.jpg" alt="FK Bukovičke Čivčije – igrač broj 1" loading="lazy" />
+              <div class="player-body">
+                <div class="player-top">
+                  <span class="number">1</span>
+                  <span class="pos">Golman</span>
+                </div>
+                <h4 class="player-name">Ime i prezime</h4>
+                <p class="muted small">Napomena (opciono)</p>
+              </div>
+            </article>
+
+            <article class="player">
+              <img src="images/igrac-02.jpg" alt="FK Bukovičke Čivčije – igrač broj 5" loading="lazy" />
+              <div class="player-body">
+                <div class="player-top">
+                  <span class="number">5</span>
+                  <span class="pos">Odbrana</span>
+                </div>
+                <h4 class="player-name">Ime i prezime</h4>
+                <p class="muted small">Štoper / bek</p>
+              </div>
+            </article>
+
+            <article class="player">
+              <img src="images/igrac-03.jpg" alt="FK Bukovičke Čivčije – igrač broj 8" loading="lazy" />
+              <div class="player-body">
+                <div class="player-top">
+                  <span class="number">8</span>
+                  <span class="pos">Vezni</span>
+                </div>
+                <h4 class="player-name">Ime i prezime</h4>
+                <p class="muted small">Centralni vezni</p>
+              </div>
+            </article>
+
+            <article class="player">
+              <img src="images/igrac-04.jpg" alt="FK Bukovičke Čivčije – igrač broj 9" loading="lazy" />
+              <div class="player-body">
+                <div class="player-top">
+                  <span class="number">9</span>
+                  <span class="pos">Napad</span>
+                </div>
+                <h4 class="player-name">Ime i prezime</h4>
+                <p class="muted small">Napadač</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="two-col" style="margin-top: 1rem;">
+          <div class="card">
+            <h3>Stručni štab</h3>
+            <ul class="list">
+              <li><strong>Trener:</strong> Ime i prezime</li>
+              <li><strong>Pomoćni trener:</strong> Ime i prezime</li>
+              <li><strong>Predstavnik kluba:</strong> Ime i prezime</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Kako dodati igrače</h3>
+            <ol class="muted small">
+              <li>Napravite folder <code>images/</code>.</li>
+              <li>Dodajte slike (npr. <code>igrac-05.jpg</code>).</li>
+              <li>Kopirajte jednu karticu <code>&lt;article class="player"&gt;</code> i promijenite podatke.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIJA -->
+    <section class="section alt" id="galerija">
+      <div class="container">
+        <div class="section-head">
+          <h2>Slike</h2>
+          <p class="muted">
+            Fotografije sa utakmica, treninga i klupskih događaja.
+          </p>
+        </div>
+
+        <div class="gallery" aria-label="Galerija slika">
+          <figure class="gallery-item">
+            <img src="images/galerija-01.jpg" alt="FK Bukovičke Čivčije – utakmica" loading="lazy" />
+            <figcaption class="muted small">Utakmica</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/galerija-02.jpg" alt="FK Bukovičke Čivčije – trening" loading="lazy" />
+            <figcaption class="muted small">Trening</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/galerija-03.jpg" alt="FK Bukovičke Čivčije – tim i navijači" loading="lazy" />
+            <figcaption class="muted small">Tim i navijači</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/galerija-04.jpg" alt="FK Bukovičke Čivčije – timska fotografija" loading="lazy" />
+            <figcaption class="muted small">Timska fotografija</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/galerija-05.jpg" alt="FK Bukovičke Čivčije – stadion" loading="lazy" />
+            <figcaption class="muted small">Stadion</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img src="images/galerija-06.jpg" alt="FK Bukovičke Čivčije – klupski događaj" loading="lazy" />
+            <figcaption class="muted small">Klupski događaj</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ČLANSTVO -->
+    <section class="section" id="clanstvo">
+      <div class="container">
+        <h2>Članstvo</h2>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Kako možete pomoći klubu</h3>
+            <ul class="list">
+              <li>Učlanjenje i redovno prisustvo treninzima</li>
+              <li>Podrška na utakmicama i volontiranje</li>
+              <li>Sponzorstvo / donacije (ako je актуелно)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Učlanjenje</h3>
+            <p>
+              Preuzmite pristupnicu ili nam se javite putem e‑maila. Rado ćemo odgovoriti na sva pitanja.
+            </p>
+
+            <div class="actions">
+              <a class="button" href="#" onclick="alert('Dodaj PDF u projekat (npr. pristupnica.pdf) pa promijeni link.'); return false;">Pristupnica (PDF)</a>
+              <a class="button button-secondary" href="#kontakt">Kontakt</a>
+            </div>
+
+            <p class="muted small">
+              Kada ubaciš PDF u isti folder, link stavi na: <code>href="pristupnica.pdf"</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section alt" id="kontakt">
+      <div class="container">
+        <h2>Kontakt</h2>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Kontakt informacije</h3>
+            <p><strong>E‑mail:</strong> <a href="mailto:kontakt@klub.ba">kontakt@klub.ba</a></p>
+            <p><strong>Adresa:</strong> Ulica i broj, Poštanski broj, Grad</p>
+            <p class="muted small">
+              Ovdje ubaci i telefon ili društvene mreže ako ih imate (Instagram/Facebook).
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Kontakt forma</h3>
+            <p class="muted small">
+              Ako želite formu, za statički sajt treba servis poput Formspree ili Netlify Forms.
+            </p>
+
+            <form action="https://formspree.io/f/DEINE_FORM_ID" method="POST">
+              <label>
+                Ime
+                <input name="name" type="text" autocomplete="name" required />
+              </label>
+
+              <label>
+                E‑mail
+                <input name="email" type="email" autocomplete="email" required />
+              </label>
+
+              <label>
+                Poruka
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+
+              <button class="button" type="submit">Pošalji</button>
+            </form>
+
+            <p class="muted small">
+              Ako ne želite formu, slobodno je obrišite i ostavite samo e‑mail.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRAVNO -->
+    <section class="section" id="pravno">
+      <div class="container">
+        <h2>Pravne informacije</h2>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Impresum</h3>
+            <p class="muted small">
+              Unesite službene podatke kluba (naziv, adresa, odgovorna osoba, kontakt).
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Privatnost</h3>
+            <p class="muted small">
+              Ako koristite kontakt formu, mape ili ugradnje društvenih mreža, dodajte politiku privatnosti.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Napomene</h3>
+            <p class="muted small">
+              Po potrebi: napomena o vanjskim linkovima i sadržaju.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> FK Bukovičke Čivčije</p>
+      <div class="footer-links">
+        <a href="#pravno">Pravne informacije</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
